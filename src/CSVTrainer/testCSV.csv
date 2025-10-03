@@ -1,0 +1,10 @@
+1;Name1;Details1;[1, 2, 4]
+2;Name2;Details2;[5, 6, 7]
+3;Name3;Details3;[2, 4]
+
+1;Name1;Details1;[8, 9, 10]
+2;Name2;Details2;[113, 11, 13]
+3;Name3;Details3;[33, 34]
+Name1
+Name2
+Name3
